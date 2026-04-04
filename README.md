@@ -1,3 +1,5 @@
+![logo URV](docs/urv.jpg){width=400px}
+
 # Lab 3 – Data Store (QueryBuilder, Caché APCu i Redis) - Solució
 
 Aqui el codi solucionat dels exercicis pas a pas.
