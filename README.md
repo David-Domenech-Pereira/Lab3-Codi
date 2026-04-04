@@ -1,8 +1,10 @@
-# Lab 3 – Data Store (QueryBuilder, Caché APCu i Redis)
+# Lab 3 – Data Store (QueryBuilder, Caché APCu i Redis) - Solució
 
-Com a tal fer els exercicis no compta per a nota, però si els pengeu al Moodle podré tenir-ho en compte.
+Aqui el codi solucionat dels exercicis pas a pas.
 
-Vull que no els feu amb IA per a que entengueu el que esteu fent, si teniu algun dubte o alguna cosa que no sabeu fer, feu un mail a david.domenech@urv.cat
+El codi que heu de fer servir el teniu aquí: https://github.com/Sistemes-de-comerc-electronic/Lab3
+
+Al moodle veureu un enllaç per Github Classroom on us farà una versió del codi que heu de fer servir. No és el codi final, sinó el codi que heu de modificar per fer els exercicis.
 
 ---
 
